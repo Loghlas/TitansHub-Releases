@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T17:05:17.894Z",
+  "updatedAt": "2026-12-14T22:45:22.767Z",
   "timezone": "UTC",
   "coverage": {
     "from": "2026-09-01",
-    "to": "2027-01-06"
+    "to": "2027-01-13"
   },
   "events": [
     {
@@ -6430,6 +6430,15 @@
       "startsAt": "2027-01-01T16:00:00.000Z"
     },
     {
+      "id": "pdf:boss:avatar:2027-01-08:16:00",
+      "category": "boss",
+      "title": "Avatar",
+      "canonicalName": "Avatar",
+      "definitionId": "boss:avatar",
+      "allDay": false,
+      "startsAt": "2027-01-08T16:00:00.000Z"
+    },
+    {
       "id": "pdf:boss:cyclops-lord:2026-11-18:20:00",
       "category": "boss",
       "title": "Cyclops Lord",
@@ -6583,6 +6592,24 @@
       "startsAt": "2027-01-05T20:00:00.000Z"
     },
     {
+      "id": "pdf:boss:cyclops-lord:2027-01-08:20:00",
+      "category": "boss",
+      "title": "Cyclops Lord",
+      "canonicalName": "Cyclops Lord",
+      "definitionId": "boss:cyclops-lord",
+      "allDay": false,
+      "startsAt": "2027-01-08T20:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:cyclops-lord:2027-01-11:20:00",
+      "category": "boss",
+      "title": "Cyclops Lord",
+      "canonicalName": "Cyclops Lord",
+      "definitionId": "boss:cyclops-lord",
+      "allDay": false,
+      "startsAt": "2027-01-11T20:00:00.000Z"
+    },
+    {
       "id": "pdf:boss:elder-crushtacean:2026-11-19:00:00",
       "category": "boss",
       "title": "Elder Crushtacean",
@@ -6644,6 +6671,15 @@
       "definitionId": "boss:elder-crushtacean",
       "allDay": false,
       "startsAt": "2026-12-31T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:elder-crushtacean:2027-01-07:00:00",
+      "category": "boss",
+      "title": "Elder Crushtacean",
+      "canonicalName": "Elder Crushtacean",
+      "definitionId": "boss:elder-crushtacean",
+      "allDay": false,
+      "startsAt": "2027-01-07T00:00:00.000Z"
     },
     {
       "id": "pdf:boss:greater-anubis:2026-11-19:04:00",
@@ -6871,6 +6907,33 @@
       "startsAt": "2027-01-06T04:00:00.000Z"
     },
     {
+      "id": "pdf:boss:greater-anubis:2027-01-08:04:00",
+      "category": "boss",
+      "title": "Greater Anubis",
+      "canonicalName": "Greater Anubis",
+      "definitionId": "boss:greater-anubis",
+      "allDay": false,
+      "startsAt": "2027-01-08T04:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:greater-anubis:2027-01-10:04:00",
+      "category": "boss",
+      "title": "Greater Anubis",
+      "canonicalName": "Greater Anubis",
+      "definitionId": "boss:greater-anubis",
+      "allDay": false,
+      "startsAt": "2027-01-10T04:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:greater-anubis:2027-01-12:04:00",
+      "category": "boss",
+      "title": "Greater Anubis",
+      "canonicalName": "Greater Anubis",
+      "definitionId": "boss:greater-anubis",
+      "allDay": false,
+      "startsAt": "2027-01-12T04:00:00.000Z"
+    },
+    {
       "id": "pdf:boss:harpy-matriarch:2026-11-19:16:00",
       "category": "boss",
       "title": "Harpy Matriarch",
@@ -6961,6 +7024,24 @@
       "startsAt": "2027-01-03T16:00:00.000Z"
     },
     {
+      "id": "pdf:boss:harpy-matriarch:2027-01-08:16:00",
+      "category": "boss",
+      "title": "Harpy Matriarch",
+      "canonicalName": "Harpy Matriarch",
+      "definitionId": "boss:harpy-matriarch",
+      "allDay": false,
+      "startsAt": "2027-01-08T16:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:harpy-matriarch:2027-01-13:16:00",
+      "category": "boss",
+      "title": "Harpy Matriarch",
+      "canonicalName": "Harpy Matriarch",
+      "definitionId": "boss:harpy-matriarch",
+      "allDay": false,
+      "startsAt": "2027-01-13T16:00:00.000Z"
+    },
+    {
       "id": "pdf:boss:mermaid-queen:2026-11-18:20:00",
       "category": "boss",
       "title": "Mermaid Queen",
@@ -7049,6 +7130,24 @@
       "definitionId": "boss:mermaid-queen",
       "allDay": false,
       "startsAt": "2027-01-02T20:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:mermaid-queen:2027-01-07:20:00",
+      "category": "boss",
+      "title": "Mermaid Queen",
+      "canonicalName": "Mermaid Queen",
+      "definitionId": "boss:mermaid-queen",
+      "allDay": false,
+      "startsAt": "2027-01-07T20:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:mermaid-queen:2027-01-12:20:00",
+      "category": "boss",
+      "title": "Mermaid Queen",
+      "canonicalName": "Mermaid Queen",
+      "definitionId": "boss:mermaid-queen",
+      "allDay": false,
+      "startsAt": "2027-01-12T20:00:00.000Z"
     },
     {
       "id": "pdf:boss:mushgoon:2026-11-18:18:00",
@@ -7501,6 +7600,69 @@
       "startsAt": "2027-01-06T18:00:00.000Z"
     },
     {
+      "id": "pdf:boss:mushgoon:2027-01-07:18:00",
+      "category": "boss",
+      "title": "Mushgoon",
+      "canonicalName": "Mushgoon",
+      "definitionId": "boss:mushgoon",
+      "allDay": false,
+      "startsAt": "2027-01-07T18:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:mushgoon:2027-01-08:18:00",
+      "category": "boss",
+      "title": "Mushgoon",
+      "canonicalName": "Mushgoon",
+      "definitionId": "boss:mushgoon",
+      "allDay": false,
+      "startsAt": "2027-01-08T18:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:mushgoon:2027-01-09:18:00",
+      "category": "boss",
+      "title": "Mushgoon",
+      "canonicalName": "Mushgoon",
+      "definitionId": "boss:mushgoon",
+      "allDay": false,
+      "startsAt": "2027-01-09T18:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:mushgoon:2027-01-10:18:00",
+      "category": "boss",
+      "title": "Mushgoon",
+      "canonicalName": "Mushgoon",
+      "definitionId": "boss:mushgoon",
+      "allDay": false,
+      "startsAt": "2027-01-10T18:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:mushgoon:2027-01-11:18:00",
+      "category": "boss",
+      "title": "Mushgoon",
+      "canonicalName": "Mushgoon",
+      "definitionId": "boss:mushgoon",
+      "allDay": false,
+      "startsAt": "2027-01-11T18:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:mushgoon:2027-01-12:18:00",
+      "category": "boss",
+      "title": "Mushgoon",
+      "canonicalName": "Mushgoon",
+      "definitionId": "boss:mushgoon",
+      "allDay": false,
+      "startsAt": "2027-01-12T18:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:mushgoon:2027-01-13:18:00",
+      "category": "boss",
+      "title": "Mushgoon",
+      "canonicalName": "Mushgoon",
+      "definitionId": "boss:mushgoon",
+      "allDay": false,
+      "startsAt": "2027-01-13T18:00:00.000Z"
+    },
+    {
       "id": "pdf:boss:toadwitch:2026-11-18:12:00",
       "category": "boss",
       "title": "Toadwitch",
@@ -7949,6 +8111,69 @@
       "definitionId": "boss:toadwitch",
       "allDay": false,
       "startsAt": "2027-01-06T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:toadwitch:2027-01-07:12:00",
+      "category": "boss",
+      "title": "Toadwitch",
+      "canonicalName": "Toadwitch",
+      "definitionId": "boss:toadwitch",
+      "allDay": false,
+      "startsAt": "2027-01-07T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:toadwitch:2027-01-08:12:00",
+      "category": "boss",
+      "title": "Toadwitch",
+      "canonicalName": "Toadwitch",
+      "definitionId": "boss:toadwitch",
+      "allDay": false,
+      "startsAt": "2027-01-08T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:toadwitch:2027-01-09:12:00",
+      "category": "boss",
+      "title": "Toadwitch",
+      "canonicalName": "Toadwitch",
+      "definitionId": "boss:toadwitch",
+      "allDay": false,
+      "startsAt": "2027-01-09T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:toadwitch:2027-01-10:12:00",
+      "category": "boss",
+      "title": "Toadwitch",
+      "canonicalName": "Toadwitch",
+      "definitionId": "boss:toadwitch",
+      "allDay": false,
+      "startsAt": "2027-01-10T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:toadwitch:2027-01-11:12:00",
+      "category": "boss",
+      "title": "Toadwitch",
+      "canonicalName": "Toadwitch",
+      "definitionId": "boss:toadwitch",
+      "allDay": false,
+      "startsAt": "2027-01-11T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:toadwitch:2027-01-12:12:00",
+      "category": "boss",
+      "title": "Toadwitch",
+      "canonicalName": "Toadwitch",
+      "definitionId": "boss:toadwitch",
+      "allDay": false,
+      "startsAt": "2027-01-12T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:toadwitch:2027-01-13:12:00",
+      "category": "boss",
+      "title": "Toadwitch",
+      "canonicalName": "Toadwitch",
+      "definitionId": "boss:toadwitch",
+      "allDay": false,
+      "startsAt": "2027-01-13T12:00:00.000Z"
     },
     {
       "id": "pdf:boss:troublin-chief:2026-11-18:00:00",
@@ -8401,6 +8626,69 @@
       "startsAt": "2027-01-06T00:00:00.000Z"
     },
     {
+      "id": "pdf:boss:troublin-chief:2027-01-07:00:00",
+      "category": "boss",
+      "title": "Troublin Chief",
+      "canonicalName": "Troublin Chief",
+      "definitionId": "boss:troublin-chief",
+      "allDay": false,
+      "startsAt": "2027-01-07T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:troublin-chief:2027-01-08:00:00",
+      "category": "boss",
+      "title": "Troublin Chief",
+      "canonicalName": "Troublin Chief",
+      "definitionId": "boss:troublin-chief",
+      "allDay": false,
+      "startsAt": "2027-01-08T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:troublin-chief:2027-01-09:00:00",
+      "category": "boss",
+      "title": "Troublin Chief",
+      "canonicalName": "Troublin Chief",
+      "definitionId": "boss:troublin-chief",
+      "allDay": false,
+      "startsAt": "2027-01-09T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:troublin-chief:2027-01-10:00:00",
+      "category": "boss",
+      "title": "Troublin Chief",
+      "canonicalName": "Troublin Chief",
+      "definitionId": "boss:troublin-chief",
+      "allDay": false,
+      "startsAt": "2027-01-10T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:troublin-chief:2027-01-11:00:00",
+      "category": "boss",
+      "title": "Troublin Chief",
+      "canonicalName": "Troublin Chief",
+      "definitionId": "boss:troublin-chief",
+      "allDay": false,
+      "startsAt": "2027-01-11T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:troublin-chief:2027-01-12:00:00",
+      "category": "boss",
+      "title": "Troublin Chief",
+      "canonicalName": "Troublin Chief",
+      "definitionId": "boss:troublin-chief",
+      "allDay": false,
+      "startsAt": "2027-01-12T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:troublin-chief:2027-01-13:00:00",
+      "category": "boss",
+      "title": "Troublin Chief",
+      "canonicalName": "Troublin Chief",
+      "definitionId": "boss:troublin-chief",
+      "allDay": false,
+      "startsAt": "2027-01-13T00:00:00.000Z"
+    },
+    {
       "id": "pdf:boss:tyrannosaurus-rex:2026-11-22:08:00",
       "category": "boss",
       "title": "Tyrannosaurus Rex",
@@ -8462,6 +8750,15 @@
       "definitionId": "boss:tyrannosaurus-rex",
       "allDay": false,
       "startsAt": "2027-01-03T08:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:tyrannosaurus-rex:2027-01-10:08:00",
+      "category": "boss",
+      "title": "Tyrannosaurus Rex",
+      "canonicalName": "Tyrannosaurus Rex",
+      "definitionId": "boss:tyrannosaurus-rex",
+      "allDay": false,
+      "startsAt": "2027-01-10T08:00:00.000Z"
     },
     {
       "id": "pdf:boss:tyrant-king:2026-11-18:00:00",
@@ -8554,6 +8851,24 @@
       "startsAt": "2027-01-02T00:00:00.000Z"
     },
     {
+      "id": "pdf:boss:tyrant-king:2027-01-07:00:00",
+      "category": "boss",
+      "title": "Tyrant King",
+      "canonicalName": "Tyrant King",
+      "definitionId": "boss:tyrant-king",
+      "allDay": false,
+      "startsAt": "2027-01-07T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:tyrant-king:2027-01-12:00:00",
+      "category": "boss",
+      "title": "Tyrant King",
+      "canonicalName": "Tyrant King",
+      "definitionId": "boss:tyrant-king",
+      "allDay": false,
+      "startsAt": "2027-01-12T00:00:00.000Z"
+    },
+    {
       "id": "pdf:boss:void-creature:2026-11-19:20:00",
       "category": "boss",
       "title": "Void Creature",
@@ -8615,6 +8930,15 @@
       "definitionId": "boss:void-creature",
       "allDay": false,
       "startsAt": "2026-12-31T20:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:void-creature:2027-01-07:20:00",
+      "category": "boss",
+      "title": "Void Creature",
+      "canonicalName": "Void Creature",
+      "definitionId": "boss:void-creature",
+      "allDay": false,
+      "startsAt": "2027-01-07T20:00:00.000Z"
     },
     {
       "id": "pdf:boss:yeti-king:2026-11-18:06:00",
@@ -9067,6 +9391,69 @@
       "startsAt": "2027-01-06T06:00:00.000Z"
     },
     {
+      "id": "pdf:boss:yeti-king:2027-01-07:06:00",
+      "category": "boss",
+      "title": "Yeti King",
+      "canonicalName": "Yeti King",
+      "definitionId": "boss:yeti-king",
+      "allDay": false,
+      "startsAt": "2027-01-07T06:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:yeti-king:2027-01-08:06:00",
+      "category": "boss",
+      "title": "Yeti King",
+      "canonicalName": "Yeti King",
+      "definitionId": "boss:yeti-king",
+      "allDay": false,
+      "startsAt": "2027-01-08T06:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:yeti-king:2027-01-09:06:00",
+      "category": "boss",
+      "title": "Yeti King",
+      "canonicalName": "Yeti King",
+      "definitionId": "boss:yeti-king",
+      "allDay": false,
+      "startsAt": "2027-01-09T06:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:yeti-king:2027-01-10:06:00",
+      "category": "boss",
+      "title": "Yeti King",
+      "canonicalName": "Yeti King",
+      "definitionId": "boss:yeti-king",
+      "allDay": false,
+      "startsAt": "2027-01-10T06:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:yeti-king:2027-01-11:06:00",
+      "category": "boss",
+      "title": "Yeti King",
+      "canonicalName": "Yeti King",
+      "definitionId": "boss:yeti-king",
+      "allDay": false,
+      "startsAt": "2027-01-11T06:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:yeti-king:2027-01-12:06:00",
+      "category": "boss",
+      "title": "Yeti King",
+      "canonicalName": "Yeti King",
+      "definitionId": "boss:yeti-king",
+      "allDay": false,
+      "startsAt": "2027-01-12T06:00:00.000Z"
+    },
+    {
+      "id": "pdf:boss:yeti-king:2027-01-13:06:00",
+      "category": "boss",
+      "title": "Yeti King",
+      "canonicalName": "Yeti King",
+      "definitionId": "boss:yeti-king",
+      "allDay": false,
+      "startsAt": "2027-01-13T06:00:00.000Z"
+    },
+    {
       "id": "pdf:champion:argon:2026-11-19:12:00",
       "category": "champion",
       "title": "Argon",
@@ -9292,6 +9679,33 @@
       "startsAt": "2027-01-06T12:00:00.000Z"
     },
     {
+      "id": "pdf:champion:argon:2027-01-08:12:00",
+      "category": "champion",
+      "title": "Argon",
+      "canonicalName": "Argon",
+      "definitionId": "champion:argon",
+      "allDay": false,
+      "startsAt": "2027-01-08T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:argon:2027-01-10:12:00",
+      "category": "champion",
+      "title": "Argon",
+      "canonicalName": "Argon",
+      "definitionId": "champion:argon",
+      "allDay": false,
+      "startsAt": "2027-01-10T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:argon:2027-01-12:12:00",
+      "category": "champion",
+      "title": "Argon",
+      "canonicalName": "Argon",
+      "definitionId": "champion:argon",
+      "allDay": false,
+      "startsAt": "2027-01-12T12:00:00.000Z"
+    },
+    {
       "id": "pdf:champion:ashley:2026-11-18:20:00",
       "category": "champion",
       "title": "Ashley",
@@ -9445,6 +9859,24 @@
       "startsAt": "2027-01-05T20:00:00.000Z"
     },
     {
+      "id": "pdf:champion:ashley:2027-01-08:20:00",
+      "category": "champion",
+      "title": "Ashley",
+      "canonicalName": "Ashley",
+      "definitionId": "champion:ashley",
+      "allDay": false,
+      "startsAt": "2027-01-08T20:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:ashley:2027-01-11:20:00",
+      "category": "champion",
+      "title": "Ashley",
+      "canonicalName": "Ashley",
+      "definitionId": "champion:ashley",
+      "allDay": false,
+      "startsAt": "2027-01-11T20:00:00.000Z"
+    },
+    {
       "id": "pdf:champion:bjorn:2026-11-20:00:00",
       "category": "champion",
       "title": "Bjorn",
@@ -9587,6 +10019,33 @@
       "definitionId": "champion:bjorn",
       "allDay": false,
       "startsAt": "2027-01-04T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:bjorn:2027-01-07:00:00",
+      "category": "champion",
+      "title": "Bjorn",
+      "canonicalName": "Bjorn",
+      "definitionId": "champion:bjorn",
+      "allDay": false,
+      "startsAt": "2027-01-07T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:bjorn:2027-01-10:00:00",
+      "category": "champion",
+      "title": "Bjorn",
+      "canonicalName": "Bjorn",
+      "definitionId": "champion:bjorn",
+      "allDay": false,
+      "startsAt": "2027-01-10T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:bjorn:2027-01-13:00:00",
+      "category": "champion",
+      "title": "Bjorn",
+      "canonicalName": "Bjorn",
+      "definitionId": "champion:bjorn",
+      "allDay": false,
+      "startsAt": "2027-01-13T00:00:00.000Z"
     },
     {
       "id": "pdf:champion:donovan:2026-11-19:16:00",
@@ -9742,6 +10201,24 @@
       "startsAt": "2027-01-06T16:00:00.000Z"
     },
     {
+      "id": "pdf:champion:donovan:2027-01-09:16:00",
+      "category": "champion",
+      "title": "Donovan",
+      "canonicalName": "Donovan",
+      "definitionId": "champion:donovan",
+      "allDay": false,
+      "startsAt": "2027-01-09T16:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:donovan:2027-01-12:16:00",
+      "category": "champion",
+      "title": "Donovan",
+      "canonicalName": "Donovan",
+      "definitionId": "champion:donovan",
+      "allDay": false,
+      "startsAt": "2027-01-12T16:00:00.000Z"
+    },
+    {
       "id": "pdf:champion:hemma:2026-11-18:00:00",
       "category": "champion",
       "title": "Hemma",
@@ -9893,6 +10370,24 @@
       "definitionId": "champion:hemma",
       "allDay": false,
       "startsAt": "2027-01-05T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:hemma:2027-01-08:00:00",
+      "category": "champion",
+      "title": "Hemma",
+      "canonicalName": "Hemma",
+      "definitionId": "champion:hemma",
+      "allDay": false,
+      "startsAt": "2027-01-08T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:hemma:2027-01-11:00:00",
+      "category": "champion",
+      "title": "Hemma",
+      "canonicalName": "Hemma",
+      "definitionId": "champion:hemma",
+      "allDay": false,
+      "startsAt": "2027-01-11T00:00:00.000Z"
     },
     {
       "id": "pdf:champion:lilu:2026-11-18:12:00",
@@ -10120,6 +10615,42 @@
       "startsAt": "2027-01-05T12:00:00.000Z"
     },
     {
+      "id": "pdf:champion:lilu:2027-01-07:12:00",
+      "category": "champion",
+      "title": "Lilu",
+      "canonicalName": "Lilu",
+      "definitionId": "champion:lilu",
+      "allDay": false,
+      "startsAt": "2027-01-07T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:lilu:2027-01-09:12:00",
+      "category": "champion",
+      "title": "Lilu",
+      "canonicalName": "Lilu",
+      "definitionId": "champion:lilu",
+      "allDay": false,
+      "startsAt": "2027-01-09T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:lilu:2027-01-11:12:00",
+      "category": "champion",
+      "title": "Lilu",
+      "canonicalName": "Lilu",
+      "definitionId": "champion:lilu",
+      "allDay": false,
+      "startsAt": "2027-01-11T12:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:lilu:2027-01-13:12:00",
+      "category": "champion",
+      "title": "Lilu",
+      "canonicalName": "Lilu",
+      "definitionId": "champion:lilu",
+      "allDay": false,
+      "startsAt": "2027-01-13T12:00:00.000Z"
+    },
+    {
       "id": "pdf:champion:malady:2026-11-20:20:00",
       "category": "champion",
       "title": "Malady",
@@ -10262,6 +10793,33 @@
       "definitionId": "champion:malady",
       "allDay": false,
       "startsAt": "2027-01-04T20:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:malady:2027-01-07:20:00",
+      "category": "champion",
+      "title": "Malady",
+      "canonicalName": "Malady",
+      "definitionId": "champion:malady",
+      "allDay": false,
+      "startsAt": "2027-01-07T20:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:malady:2027-01-10:20:00",
+      "category": "champion",
+      "title": "Malady",
+      "canonicalName": "Malady",
+      "definitionId": "champion:malady",
+      "allDay": false,
+      "startsAt": "2027-01-10T20:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:malady:2027-01-13:20:00",
+      "category": "champion",
+      "title": "Malady",
+      "canonicalName": "Malady",
+      "definitionId": "champion:malady",
+      "allDay": false,
+      "startsAt": "2027-01-13T20:00:00.000Z"
     },
     {
       "id": "pdf:champion:polonia:2026-11-18:00:00",
@@ -10415,6 +10973,24 @@
       "definitionId": "champion:polonia",
       "allDay": false,
       "startsAt": "2027-01-05T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:polonia:2027-01-08:00:00",
+      "category": "champion",
+      "title": "Polonia",
+      "canonicalName": "Polonia",
+      "definitionId": "champion:polonia",
+      "allDay": false,
+      "startsAt": "2027-01-08T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:polonia:2027-01-11:00:00",
+      "category": "champion",
+      "title": "Polonia",
+      "canonicalName": "Polonia",
+      "definitionId": "champion:polonia",
+      "allDay": false,
+      "startsAt": "2027-01-11T00:00:00.000Z"
     },
     {
       "id": "pdf:champion:rudo:2026-11-19:20:00",
@@ -10642,6 +11218,33 @@
       "startsAt": "2027-01-06T20:00:00.000Z"
     },
     {
+      "id": "pdf:champion:rudo:2027-01-08:20:00",
+      "category": "champion",
+      "title": "Rudo",
+      "canonicalName": "Rudo",
+      "definitionId": "champion:rudo",
+      "allDay": false,
+      "startsAt": "2027-01-08T20:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:rudo:2027-01-10:20:00",
+      "category": "champion",
+      "title": "Rudo",
+      "canonicalName": "Rudo",
+      "definitionId": "champion:rudo",
+      "allDay": false,
+      "startsAt": "2027-01-10T20:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:rudo:2027-01-12:20:00",
+      "category": "champion",
+      "title": "Rudo",
+      "canonicalName": "Rudo",
+      "definitionId": "champion:rudo",
+      "allDay": false,
+      "startsAt": "2027-01-12T20:00:00.000Z"
+    },
+    {
       "id": "pdf:champion:sia:2026-11-19:16:00",
       "category": "champion",
       "title": "Sia",
@@ -10865,6 +11468,33 @@
       "definitionId": "champion:sia",
       "allDay": false,
       "startsAt": "2027-01-06T16:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:sia:2027-01-08:16:00",
+      "category": "champion",
+      "title": "Sia",
+      "canonicalName": "Sia",
+      "definitionId": "champion:sia",
+      "allDay": false,
+      "startsAt": "2027-01-08T16:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:sia:2027-01-10:16:00",
+      "category": "champion",
+      "title": "Sia",
+      "canonicalName": "Sia",
+      "definitionId": "champion:sia",
+      "allDay": false,
+      "startsAt": "2027-01-10T16:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:sia:2027-01-12:16:00",
+      "category": "champion",
+      "title": "Sia",
+      "canonicalName": "Sia",
+      "definitionId": "champion:sia",
+      "allDay": false,
+      "startsAt": "2027-01-12T16:00:00.000Z"
     },
     {
       "id": "pdf:champion:yami:2026-11-18:16:00",
@@ -11092,6 +11722,42 @@
       "startsAt": "2027-01-05T16:00:00.000Z"
     },
     {
+      "id": "pdf:champion:yami:2027-01-07:16:00",
+      "category": "champion",
+      "title": "Yami",
+      "canonicalName": "Yami",
+      "definitionId": "champion:yami",
+      "allDay": false,
+      "startsAt": "2027-01-07T16:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:yami:2027-01-09:16:00",
+      "category": "champion",
+      "title": "Yami",
+      "canonicalName": "Yami",
+      "definitionId": "champion:yami",
+      "allDay": false,
+      "startsAt": "2027-01-09T16:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:yami:2027-01-11:16:00",
+      "category": "champion",
+      "title": "Yami",
+      "canonicalName": "Yami",
+      "definitionId": "champion:yami",
+      "allDay": false,
+      "startsAt": "2027-01-11T16:00:00.000Z"
+    },
+    {
+      "id": "pdf:champion:yami:2027-01-13:16:00",
+      "category": "champion",
+      "title": "Yami",
+      "canonicalName": "Yami",
+      "definitionId": "champion:yami",
+      "allDay": false,
+      "startsAt": "2027-01-13T16:00:00.000Z"
+    },
+    {
       "id": "pdf:dragon-invasion:dragon-invasion:2026-11-19:15:00",
       "category": "dragon-invasion",
       "title": "Dragon Invasion",
@@ -11173,6 +11839,15 @@
       "startsAt": "2026-12-12T15:00:00.000Z"
     },
     {
+      "id": "pdf:flash-quest:cyclops-merchant:2027-01-12:15:00",
+      "category": "flash-quest",
+      "title": "Cyclops Merchant",
+      "canonicalName": "Cyclops Merchant",
+      "definitionId": "flash-quest:cyclops-merchant",
+      "allDay": false,
+      "startsAt": "2027-01-12T15:00:00.000Z"
+    },
+    {
       "id": "pdf:flash-quest:gold-golem:2026-12-02:15:00",
       "category": "flash-quest",
       "title": "Gold Golem",
@@ -11198,6 +11873,15 @@
       "definitionId": "flash-quest:moonstone-golem",
       "allDay": false,
       "startsAt": "2026-12-10T15:00:00.000Z"
+    },
+    {
+      "id": "pdf:flash-quest:moonstone-golem:2027-01-10:15:00",
+      "category": "flash-quest",
+      "title": "Moonstone Golem",
+      "canonicalName": "Moonstone Golem",
+      "definitionId": "flash-quest:moonstone-golem",
+      "allDay": false,
+      "startsAt": "2027-01-10T15:00:00.000Z"
     },
     {
       "id": "pdf:flash-quest:mushgoon-graverobber:2026-11-24:15:00",
@@ -11279,6 +11963,15 @@
       "definitionId": "flash-quest:training-instructor",
       "allDay": false,
       "startsAt": "2026-12-08T15:00:00.000Z"
+    },
+    {
+      "id": "pdf:flash-quest:training-instructor:2027-01-08:15:00",
+      "category": "flash-quest",
+      "title": "Training Instructor",
+      "canonicalName": "Training Instructor",
+      "definitionId": "flash-quest:training-instructor",
+      "allDay": false,
+      "startsAt": "2027-01-08T15:00:00.000Z"
     },
     {
       "id": "pdf:flash-quest:troublin-blacksmith:2026-11-18:15:00",
@@ -11369,6 +12062,33 @@
       "definitionId": "guest-champion:reinhold",
       "allDay": false,
       "startsAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:guest-champion:reinhold:2027-01-11:00:00",
+      "category": "guest-champion",
+      "title": "Reinhold",
+      "canonicalName": "Reinhold",
+      "definitionId": "guest-champion:reinhold",
+      "allDay": false,
+      "startsAt": "2027-01-11T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:guest-champion:reinhold:2027-01-12:00:00",
+      "category": "guest-champion",
+      "title": "Reinhold",
+      "canonicalName": "Reinhold",
+      "definitionId": "guest-champion:reinhold",
+      "allDay": false,
+      "startsAt": "2027-01-12T00:00:00.000Z"
+    },
+    {
+      "id": "pdf:guest-champion:reinhold:2027-01-13:00:00",
+      "category": "guest-champion",
+      "title": "Reinhold",
+      "canonicalName": "Reinhold",
+      "definitionId": "guest-champion:reinhold",
+      "allDay": false,
+      "startsAt": "2027-01-13T00:00:00.000Z"
     },
     {
       "id": "pdf:kings-caprice:king-s-caprice:2026-12-03:15:00",
@@ -11541,6 +12261,39 @@
       "endsAt": "2026-12-31T15:00:00.000Z"
     },
     {
+      "id": "pdf:modifier-24-hour:24-hour-modifier-event:2027-01-07:15:00",
+      "category": "modifier-24-hour",
+      "title": "24 Hour Modifier Event",
+      "canonicalName": "24 Hour Modifier Event",
+      "definitionId": "modifier-24-hour:24-hour-modifier-event",
+      "allDay": false,
+      "startsAt": "2027-01-07T15:00:00.000Z",
+      "durationDays": 1,
+      "endsAt": "2027-01-08T15:00:00.000Z"
+    },
+    {
+      "id": "pdf:modifier-24-hour:24-hour-modifier-event:2027-01-12:15:00",
+      "category": "modifier-24-hour",
+      "title": "24 Hour Modifier Event",
+      "canonicalName": "24 Hour Modifier Event",
+      "definitionId": "modifier-24-hour:24-hour-modifier-event",
+      "allDay": false,
+      "startsAt": "2027-01-12T15:00:00.000Z",
+      "durationDays": 1,
+      "endsAt": "2027-01-13T15:00:00.000Z"
+    },
+    {
+      "id": "pdf:modifier-24-hour:24-hour-modifier-event:2027-01-13:15:00",
+      "category": "modifier-24-hour",
+      "title": "24 Hour Modifier Event",
+      "canonicalName": "24 Hour Modifier Event",
+      "definitionId": "modifier-24-hour:24-hour-modifier-event",
+      "allDay": false,
+      "startsAt": "2027-01-13T15:00:00.000Z",
+      "durationDays": 1,
+      "endsAt": "2027-01-14T15:00:00.000Z"
+    },
+    {
       "id": "pdf:modifier-48-hour:48-hour-modifier-event:2026-12-12:15:00",
       "category": "modifier-48-hour",
       "title": "48 Hour Modifier Event",
@@ -11550,6 +12303,17 @@
       "startsAt": "2026-12-12T15:00:00.000Z",
       "durationDays": 2,
       "endsAt": "2026-12-14T15:00:00.000Z"
+    },
+    {
+      "id": "pdf:modifier-48-hour:48-hour-modifier-event:2027-01-09:15:00",
+      "category": "modifier-48-hour",
+      "title": "48 Hour Modifier Event",
+      "canonicalName": "48 Hour Modifier Event",
+      "definitionId": "modifier-48-hour:48-hour-modifier-event",
+      "allDay": false,
+      "startsAt": "2027-01-09T15:00:00.000Z",
+      "durationDays": 2,
+      "endsAt": "2027-01-11T15:00:00.000Z"
     },
     {
       "id": "pdf:tower-of-titans:tower-of-titans:2026-12-02:15:00",
